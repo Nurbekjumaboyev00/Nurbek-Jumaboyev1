@@ -1,0 +1,97 @@
+You are an expert GitHub profile designer and senior software engineer.
+
+Create a world-class GitHub Profile README in Markdown that looks modern, premium, and visually impressive.
+
+## About Me
+Name: Nurbek Jumaboyev
+
+I am a passionate Software Developer from Uzbekistan who enjoys building modern web applications, learning new technologies, contributing to open-source projects, and exploring Artificial Intelligence.
+
+## Goals
+- Become a Full Stack Developer
+- Master React and Node.js
+- Learn Python for AI and Automation
+- Build impactful open-source projects
+- Continuously improve problem-solving skills
+
+## Tech Stack
+Frontend:
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React
+- Tailwind CSS
+
+Backend:
+- Node.js
+- Express.js
+
+Programming Languages:
+- JavaScript
+- Python
+
+Database:
+- MongoDB
+- MySQL
+
+Tools:
+- Git
+- GitHub
+- VS Code
+- Figma
+
+## README Requirements
+
+Create a premium GitHub profile that includes:
+
+# Hero Section
+- Large animated typing banner
+- Professional greeting
+- Attractive introduction
+- Modern layout
+
+# About Me
+Short and engaging biography with emojis.
+
+# Tech Stack
+Use colorful Shields.io badges.
+
+# GitHub Analytics
+Include:
+- GitHub Stats
+- Streak Stats
+- Top Languages
+- Contribution Graph
+
+# Featured Projects
+Create beautiful project cards with placeholders.
+
+# Learning
+Show what I'm currently learning.
+
+# Goals for 2026
+Create a checklist of goals.
+
+# Connect With Me
+Include placeholders for:
+- GitHub
+- LinkedIn
+- Telegram
+- Email
+
+# Fun Facts
+Add 3–5 interesting developer-related facts.
+
+## Design Requirements
+- Elegant and clean layout
+- Dark mode friendly
+- Mobile responsive
+- Professional color palette
+- Modern developer style
+- Well-organized sections
+- Use Markdown only
+- Add plenty of icons and emojis
+- Use GitHub-compatible Markdown
+- Keep the code clean and readable
+
+The final result should look like one of the best GitHub profiles on the platform and be ready to paste directly into README.md.
